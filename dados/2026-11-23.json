@@ -1,0 +1,59 @@
+{
+  "data_referencia": "2026-11-23",
+  "regime_mercado": "Estresse cambial e fiscal no Brasil: dólar em R$5,93 (maior desde abr/2025), Ibovespa 166.376 (-3,5% na semana) com ajuste fiscal em votação na Câmara (23/11), Fed com viés de alta nas atas e ações americanas em queda; dados de fonte secundária",
+  "brasil": {
+    "selic": 13.75, "ipca_12m": 4.63, "focus_ipca_ano": 5.11, "focus_selic_fim_ano": 13.75,
+    "ntnb_longa_real": null, "di_1ano": null, "di_5anos": null,
+    "usdbrl": 5.932, "divida_bruta_pib": 82.5, "ibovespa": 166376.43, "ibov_pl_proj": null,
+    "ifix": null, "ifix_dy": null
+  },
+  "global": {
+    "fed_funds": 3.875, "cpi_eua_12m": null, "treasury_10y": null, "tips_10y": null,
+    "dxy": null, "sp500": 7323, "sp500_pl_fwd": null, "brent": null, "ouro": null, "btc_usd": null
+  },
+  "visao_classes": [
+    {"classe": "Renda fixa pós-fixada", "visao": "sobrepeso", "conviccao": "alta", "horizonte": "curto-médio", "racional": "Selic 13,75% sem marcação a mercado em meio a estresse de curva e câmbio; ~7% real líquido", "gatilho_revisao": "Âncora fiscal crível com curva devolvendo o choque"},
+    {"classe": "Prefixados", "visao": "neutro", "conviccao": "baixa", "horizonte": "médio", "racional": "Taxas ~15-16% pagam bem, mas volatilidade extrema e sem taxas atuais confirmadas", "gatilho_revisao": "Curva estável por dias, confirmada no Tesouro Direto"},
+    {"classe": "IPCA+ (NTN-B)", "visao": "sobrepeso", "conviccao": "media", "horizonte": "longo", "racional": "Juro real alto, mas sem taxa atual, gatilho do pessimista parcialmente atingido e risco de marcação; convicção rebaixada de alta para média", "gatilho_revisao": "Taxa abaixo de 6,5% ou pessimista confirmado por DI/prefixado"},
+    {"classe": "Crédito privado", "visao": "subpeso", "conviccao": "baixa", "horizonte": "curto-médio", "racional": "Sem dado de spread; títulos públicos pagam muito", "gatilho_revisao": "Spreads de debêntures/CRI com prêmio adequado"},
+    {"classe": "Ações Brasil", "visao": "neutro", "conviccao": "baixa", "horizonte": "médio-longo", "racional": "Ibovespa -3,5% na semana, sem P/L; resultado da votação fiscal decide direção; não comprar de uma vez", "gatilho_revisao": "Aprovação do ajuste fiscal confirmada, P/L e fluxo estrangeiro"},
+    {"classe": "FIIs", "visao": "subpeso", "conviccao": "baixa", "horizonte": "médio", "racional": "Hurdle da renda fixa alto; sem dado de IFIX/DY/P-VP", "gatilho_revisao": "DY e P/VP mostrando spread aberto vs NTN-B"},
+    {"classe": "Ações globais", "visao": "subpeso", "conviccao": "media", "horizonte": "curto-médio", "racional": "Ata do Fed cita possíveis novas altas; S&P 500 ~7.323 em queda; prêmio de risco ~0", "gatilho_revisao": "Treasury 10y abaixo de 4,8% ou correção de múltiplos"},
+    {"classe": "Cripto", "visao": "neutro", "conviccao": "baixa", "horizonte": "longo", "racional": "Sem dado novo de BTC; posição pequena", "gatilho_revisao": "Preço acima de US$90 mil com fluxo de ETF consistente"},
+    {"classe": "Ouro/dólar (proteção)", "visao": "sobrepeso", "conviccao": "baixa", "horizonte": "longo", "racional": "Gatilho de dólar >R$5,80 atingido (fonte única); dólar já subiu ~9% no mês, risco de comprar depois da alta; ouro sem dado novo", "gatilho_revisao": "Dólar abaixo de R$5,10 ou ruptura fiscal confirmada"}
+  ],
+  "cenarios": [
+    {"nome": "base", "probabilidade": 0.42, "resumo": "Ajuste fiscal aprovado em versão reduzida, sem âncora plena; Copom em pausa; dólar R$5,40-5,90; juros longos 14-15,5%; Fed sobe uma vez em dezembro; Ibovespa 150-185 mil"},
+    {"nome": "otimista", "probabilidade": 0.10, "resumo": "Ajuste fiscal aprovado e crível com sinais adicionais; dólar abaixo de R$5,30; juros longos abaixo de 14%; cortes em 2027"},
+    {"nome": "pessimista", "probabilidade": 0.48, "resumo": "Ajuste fiscal rejeitado ou diluído e juros americanos altos; dólar R$6,00-6,30; juros longos 15,5-17%; Ibovespa 130-150 mil"}
+  ],
+  "riscos_principais": [
+    "Votação do ajuste fiscal na Câmara (23/11) e credibilidade fiscal",
+    "Dólar acima de R$5,90 com pressão sobre inflação e juros",
+    "Juros americanos e Fed com viés de alta (ata de 19/11)",
+    "Inflação brasileira acima do teto (4,63% em 12m) e expectativa de 2027 em 5,00%",
+    "Correção de tecnologia/IA nos EUA"
+  ],
+  "eventos_proximos_30d": [
+    {"data": "2026-11-23", "evento": "Votação do ajuste fiscal na Câmara; Focus semanal", "impacto": "alto"},
+    {"data": "2026-11-30", "evento": "Come-cotas (fim de novembro)", "impacto": "baixo"},
+    {"data": "2026-12-09", "evento": "Copom (08-09/12)", "impacto": "alto"},
+    {"data": "2026-12-09", "evento": "FOMC de dezembro (08-09/12, data não confirmada em fonte oficial)", "impacto": "alto"},
+    {"data": "2026-12-11", "evento": "IPCA de novembro (IBGE)", "impacto": "medio"}
+  ],
+  "mudancas_vs_anterior": [
+    "Dólar R$5,932 (20/11, fonte única), +4,95% na semana e +9% no mês; gatilho de dólar >R$5,80 do pessimista atingido",
+    "Ibovespa 166.376 (-3,53% na semana); Senado concluiu o projeto de ajuste fiscal, Câmara vota em 23/11",
+    "IPCA de outubro 0,14% (4,63% em 12m), abaixo do consenso; Focus de 16/11: IPCA 2026 5,11%, 2027 5,00%, Selic 2027 12,75%",
+    "Ata do Fed (19/11): novas altas podem ser necessárias; S&P 500 ~7.323",
+    "Probabilidades: base 45->42, otimista 12->10, pessimista 43->48; convicção em IPCA+ rebaixada de alta para média"
+  ],
+  "lacunas_de_dados": [
+    "Taxas atuais do Tesouro Direto, DI e NTN-B; dado de Tesouro Direto suspenso é fonte única",
+    "Focus de 23/11, ata do Copom, resultado da votação na Câmara",
+    "Treasury 10y, TIPS, DXY, CPI EUA, Brent, ouro, BTC atuais",
+    "P/L forward Ibovespa e S&P 500; IFIX, DY e P/VP; spreads de crédito privado",
+    "BCE, China, Japão; cobre, soja, minério; atividade, crédito, fiscal primário",
+    "Confirmação em fontes primárias (BCB, IBGE, B3, Tesouro, Fed, BLS)"
+  ]
+}
