@@ -1,0 +1,62 @@
+{
+  "data_referencia": "2026-12-07",
+  "regime_mercado": "Estresse fiscal-cambial em alívio parcial (dólar ~R$5,71, Trabuco anunciado na Fazenda, novo pacote esperado) com Focus mais hawkish, Treasury 10y em ~5% e Fed com alta em pauta na semana do Copom; dados de fonte secundária",
+  "brasil": {
+    "selic": 13.75, "ipca_12m": 4.63, "focus_ipca_ano": 5.17, "focus_selic_fim_ano": 13.75,
+    "ntnb_longa_real": null, "di_1ano": null, "di_5anos": null,
+    "usdbrl": 5.7084, "divida_bruta_pib": 82.5, "ibovespa": 170284, "ibov_pl_proj": null,
+    "ifix": null, "ifix_dy": null
+  },
+  "global": {
+    "fed_funds": 3.875, "cpi_eua_12m": null, "treasury_10y": 5.01, "tips_10y": null,
+    "dxy": null, "sp500": null, "sp500_pl_fwd": null, "brent": null, "ouro": null, "btc_usd": null
+  },
+  "visao_classes": [
+    {"classe": "Renda fixa pós-fixada", "visao": "sobrepeso", "conviccao": "alta", "horizonte": "curto-médio", "racional": "Selic 13,75% sem marcação a mercado; ~7% real líquido; visão mantida", "gatilho_revisao": "Âncora fiscal crível com curva devolvendo o choque"},
+    {"classe": "Prefixados", "visao": "neutro", "conviccao": "baixa", "horizonte": "médio", "racional": "Sem taxa atual confirmada; Focus Selic 2027 subiu para 13%; visão mantida", "gatilho_revisao": "Curva estável e confirmada no Tesouro Direto"},
+    {"classe": "IPCA+ (NTN-B)", "visao": "sobrepeso", "conviccao": "media", "horizonte": "longo", "racional": "Juro real alto, mas sem taxa atual e com risco de marcação; visão mantida", "gatilho_revisao": "Taxa abaixo de 6,5% ou pessimista confirmado"},
+    {"classe": "Crédito privado", "visao": "subpeso", "conviccao": "baixa", "horizonte": "curto-médio", "racional": "Sem dado de spread; visão mantida", "gatilho_revisao": "Spreads com prêmio adequado"},
+    {"classe": "Ações Brasil", "visao": "neutro", "conviccao": "baixa", "horizonte": "médio-longo", "racional": "Ibovespa 170 mil, sem P/L; quatro quedas seguidas; visão mantida", "gatilho_revisao": "P/L e fluxo estrangeiro; dólar abaixo de R$5,70"},
+    {"classe": "FIIs", "visao": "subpeso", "conviccao": "baixa", "horizonte": "médio", "racional": "Hurdle da renda fixa alto; sem dado de IFIX; visão mantida", "gatilho_revisao": "DY e P/VP atualizados"},
+    {"classe": "Ações globais", "visao": "subpeso", "conviccao": "media", "horizonte": "curto-médio", "racional": "Fed com alta em pauta e Treasury 10y em 5,01%; visão mantida", "gatilho_revisao": "Treasury 10y abaixo de 4,8%"},
+    {"classe": "Cripto", "visao": "neutro", "conviccao": "baixa", "horizonte": "longo", "racional": "Sem dado novo; visão mantida", "gatilho_revisao": "BTC acima de US$90 mil com fluxo de ETF"},
+    {"classe": "Ouro/dólar (proteção)", "visao": "sobrepeso", "conviccao": "baixa", "horizonte": "longo", "racional": "Dólar já recuou ~3%; não perseguir; visão mantida", "gatilho_revisao": "Dólar abaixo de R$5,10 ou ruptura fiscal"}
+  ],
+  "cenarios": [
+    {"nome": "base", "probabilidade": 0.47, "resumo": "Pacote novo parcialmente crível; Copom em pausa; Fed sobe e pausa; dólar R$5,40-5,90; juros longos 14-15,5%; Ibovespa 150-185 mil"},
+    {"nome": "otimista", "probabilidade": 0.10, "resumo": "Medidas críveis de maior escala; dólar abaixo de R$5,30; juros longos abaixo de 14%; cortes em 2027 mais cedo"},
+    {"nome": "pessimista", "probabilidade": 0.43, "resumo": "Pacote diluído e Fed alto com Treasury acima de 5,5%; dólar R$6,00-6,30; juros longos 15,5-17%; Ibovespa 130-150 mil"}
+  ],
+  "riscos_principais": [
+    "Fed subindo juros e Treasury 10y acima de 5,5%",
+    "Pacote fiscal anunciado mas diluído",
+    "Expectativas de inflação acima do teto e Selic alta por mais tempo",
+    "Dólar de volta a R$6,00 com repasse à inflação",
+    "Correção de tecnologia/IA nos EUA"
+  ],
+  "eventos_proximos_30d": [
+    {"data": "2026-12-07", "evento": "Boletim Focus", "impacto": "medio"},
+    {"data": "2026-12-09", "evento": "Copom (08-09/12; data não reconfirmada em fonte oficial)", "impacto": "alto"},
+    {"data": "2026-12-09", "evento": "FOMC (08-09/12; alta esperada antes do payroll fraco)", "impacto": "alto"},
+    {"data": "2026-12-10", "evento": "CPI EUA de novembro (data estimada)", "impacto": "medio"},
+    {"data": "2026-12-11", "evento": "IPCA de novembro (IBGE)", "impacto": "medio"},
+    {"data": "2026-12-17", "evento": "IPCA-15 de dezembro (data estimada)", "impacto": "baixo"}
+  ],
+  "mudancas_vs_anterior": [
+    "Dólar R$5,7084 em 04/12, ante ~R$5,90 em 24/11; Ibovespa 170.284, ante 164.796 em 23/11",
+    "Trabuco anunciado ministro da Fazenda em 26/11; novo pacote de R$50-70 bi esperado (imprensa, não confirmado)",
+    "Focus 30/11: Selic 2027 13,00% (antes 12,75%), IPCA 2027 5,19% (antes 5,00%), dólar 2026 R$5,60 (antes R$5,40), PIB 2027 0,9%",
+    "Payroll de novembro -6 mil; Treasury 10y 5,01%; Fed com alta em pauta em 09/12",
+    "Probabilidades: base 45->47, pessimista 45->43, otimista 10 mantido; visão por classe mantida"
+  ],
+  "lacunas_de_dados": [
+    "Fechamentos de 07/12 (dólar, Ibovespa, S&P 500)",
+    "Taxas atuais do Tesouro Direto, DI e NTN-B; status da suspensão do Tesouro",
+    "Selic, ata do Copom e IPCA: sem confirmação primária; núcleos e IPCA-15 de novembro",
+    "Sanção do pacote fiscal e detalhes do novo pacote",
+    "Probabilidade do Fed após o payroll; TIPS, DXY, CPI EUA, Brent, ouro, BTC; fechamentos de Wall Street",
+    "P/L forward, IFIX, DY, spreads de crédito",
+    "BCE, China, Japão, commodities, atividade, crédito",
+    "Confirmação em fontes primárias (BCB, IBGE, B3, Tesouro, Fed, BLS)"
+  ]
+}
